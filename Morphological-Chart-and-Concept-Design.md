@@ -1,3 +1,9 @@
 # # 3.1 Establishing Functions
-|SL.NO|Functions from user perspective|Functions from designer perspective|
-|
+|SL.NO|Functions from User perspective|Functions from Designer perspective|
+|:---:|:-----------------------------:|:---------------------------------:|
+|1|Locking|Mode of security|
+||        |Opening of door|
+||        |Closing of door|
+||        |Manual Lock|
+|2|Keypad Authentication|Wrong password|
+||                      |Indication|
