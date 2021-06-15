@@ -12,6 +12,11 @@
 |8|How long should the charge last?|3 hours|no|no|yes
 |9|What should be the Maximum budget?|4000-5000|no|yes|no
 |10|Do you want an alert when the battery is low?|Yes|no|no|yes
+|11|Do you want it to have a digital LED display?|No|no|no|yes|
+|12|Should the locker be rechargable or work on battery?|Rechargable|no|no|yes|
+|13|Do you want it to have voice detection?|No|no|no|yes|
+|14|Should it be Wi-Fi enabled?|No|no|no|yes|
+|15|Should it have child lock|No|no|no|yes|
 
 ## 2.2 Verified Objectives
 |SL.NO|Objectives|
