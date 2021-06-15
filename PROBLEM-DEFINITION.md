@@ -1,4 +1,5 @@
 # 2.PROBLEM DEFINITION
+## 2.1 Question and Answers
 |SL.NO|QUESTIONS|ANSWERS|OBJECTIVE|CONSTRAINTS|FUNCTIONS|
 |:-:|:-:|:-:|:-:|:-:|:-:|
 |1|What mode of security do you want?|Keypad lock|yes|no|no
@@ -11,3 +12,30 @@
 |8|How long should the charge last?|3 hours|no|no|yes
 |9|What should be the Maximum budget?|4000-5000|no|yes|no
 |10|Do you want an alert when the battery is low?|Yes|no|no|yes
+
+## 2.2 Verified Objectives
+|SL.NO|Objectives|
+|:---:|:-:|
+|1|Secure Device|
+|2|User Friendly|
+|3|Relaible|
+|4|Semi digital authentication|
+
+## 2.3 Verified Constraints
+SL.NO|Constraints|
+|:---:|:-:|
+|1|Budget-4000|
+|2|Dimension-1/1/1 ft|
+|3|Weight-1KG|
+|4|Stationary|	
+
+## 2.4 Verified Functions
+|SL.NO|Functions|
+|:---:|:-:|
+|1|Keypad lock|
+|2|Indication|
+|3|Battery operated|
+|4|Automatic door|
+
+## Problem definition statement
+Design a secure smart locker which is user friendly, has a semi digital authentication system, which is made of reliable material and is portable. The machine should not weigh more than 1 kg, should have atleast one level of security, it's dimensions should not exceed than 1*1*1 ft and the overall budget tobuild the locker should not exceed Rs. 4000. Machine should work on keypad lock, it should have an semi automatic door, should contain different storage compartments, should indicate when someone enters the wrong password and it should be battery operated.
