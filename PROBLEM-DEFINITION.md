@@ -30,8 +30,9 @@ SL.NO|Constraints|
 |2|Dimension-1/1/1 ft|
 |3|Weight-1KG|
 |4|Stationary|	
+|5|Charge-3 hours|
 ## Problem Definition Version 2.2:-
-Design a semi-digital smart locker, which is secure, it should also be reliable and user friendly. Machine must not exceed the dimensions of 1*1*1 ft, should be stationary, budget to build should not exceed Rs. 5000 and the locker should not weigh more than 1 kg.
+Design a semi-digital smart locker, which is secure, it should also be reliable and user friendly. Machine must not exceed the dimensions of 1*1*1 ft, should be stationary, budget to build should not exceed Rs. 5000, the locker should not weigh more than 1 kg and it should work for 3 hours continuously.
 
 ## 2.4 Verified Functions
 |SL.NO|Functions|
