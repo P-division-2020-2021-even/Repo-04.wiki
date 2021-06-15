@@ -20,6 +20,8 @@
 |2|User Friendly|
 |3|Relaible|
 |4|Semi digital authentication|
+## Problem Definition Version 2.1:-
+Design a semi-digital smart locker, which is secure, it should also be reliable and user friendly.
 
 ## 2.3 Verified Constraints
 SL.NO|Constraints|
@@ -28,6 +30,8 @@ SL.NO|Constraints|
 |2|Dimension-1/1/1 ft|
 |3|Weight-1KG|
 |4|Stationary|	
+## Problem Definition Version 2.2:-
+Design a semi-digital smart locker, which is secure, it should also be reliable and user friendly. Machine must not exceed the dimensions of 1*1*1 ft, should be stationary, budget to build should not exceed Rs. 5000 and the locker should not weigh more than 1 kg.
 
 ## 2.4 Verified Functions
 |SL.NO|Functions|
@@ -37,5 +41,5 @@ SL.NO|Constraints|
 |3|Battery operated|
 |4|Automatic door|
 
-## Problem definition statement
-Design a secure smart locker which is user friendly, has a semi digital authentication system, which is made of reliable material and is portable. The machine should not weigh more than 1 kg, should have atleast one level of security, it's dimensions should not exceed than 1*1*1 ft and the overall budget tobuild the locker should not exceed Rs. 4000. Machine should work on keypad lock, it should have an semi automatic door, should contain different storage compartments, should indicate when someone enters the wrong password and it should be battery operated.
+## Problem Definition Statement 2.3:-
+Design a secure smart locker which is user friendly, has a semi digital authentication system, which is made of reliable material and is portable. The machine should not weigh more than 1 kg, should have atleast one level of security, it's dimensions should not exceed than 1*1*1 ft and the overall budget to build the locker should not exceed Rs. 4000. Machine should work on keypad lock, it should have an semi automatic door, should contain different storage compartments, should indicate when someone enters the wrong password and it should be battery operated.
