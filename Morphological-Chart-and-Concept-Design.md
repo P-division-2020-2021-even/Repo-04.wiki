@@ -7,3 +7,6 @@
 ||        |Manual Lock|
 |2|Keypad Authentication|Wrong password|
 ||                      |Indication|
+||                      |Battery|
+
+# 3.2 Function Tree
