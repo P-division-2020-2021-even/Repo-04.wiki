@@ -19,3 +19,6 @@
 ## 3.4.1 Design 1(Sushma Shivangoudar)
 ![WhatsApp Image 2021-06-16 at 3 53 47 PM (2)](https://user-images.githubusercontent.com/83950474/122206237-bfafa700-cebe-11eb-93dc-48a7a8eccd8d.jpeg)
 ## 3.4.2 Design 2(Palak Jain)
+![WhatsApp Image 2021-06-16 at 3 53 47 PM (3)](https://user-images.githubusercontent.com/83950474/122206985-419fd000-cebf-11eb-8b1a-2bb9dc77d5ca.jpeg)
+## 3.4.3 Design 3(Mrutyunjay Marigoudar)
+
