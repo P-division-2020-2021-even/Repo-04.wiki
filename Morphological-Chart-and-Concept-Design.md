@@ -1,4 +1,4 @@
-# # 3.1 Establishing Functions
+# 3.1 Establishing Functions
 |SL.NO|Functions from User perspective|Functions from Designer perspective|
 |:---:|:-----------------------------:|:---------------------------------:|
 |1|Locking|Mode of security|
@@ -11,3 +11,6 @@
 
 # 3.2 Function Tree
 ![function tree 2](https://user-images.githubusercontent.com/83950474/122103410-3784bf80-ce34-11eb-8bce-133862f45c57.jpg)
+# 3.3 Morphological Chart
+<img width="628" alt="Screenshot 2021-06-16 101755" src="https://user-images.githubusercontent.com/83950474/122160334-624f3200-ce8d-11eb-8e88-22c5abc7e165.png">
+
