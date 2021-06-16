@@ -1,0 +1,19 @@
+# 4.1 Assign Weights to the Objective
+|SL.NO|OBJECTIVE|WEIGHTS|
+|:-:|:-:|:-:|
+|1|SAFETY||
+|2|EASY OF USE||
+|3|PORTABILITY||
+|4|USE OF STANDARD PARTS||
+|5|COST||
+
+# *4.2 PUGH CHART*
+|SL.NO|DESIGN OBJECTIVE|WEIGHTS|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN4|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|1|SAFETY||||||
+|2|EASY OF USE||||||
+|3|PORTABILITY||||||
+|4|USE OF STANDARD PARTS||||||
+|5|COST||||||
+|>|TOTAL WEIGHT||||||
+
