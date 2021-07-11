@@ -47,7 +47,7 @@ We need servo motor of specification Tower Pro SG-90 voltage 5V
 |Sl.NO|Components|Quantity|Voltage|Current drawn| 
 |1|DC motor|3|12V|900mA|
 |2|Arduino UNO R3|1|5V|100mA|
-|3|SG-90 Servo motor|5V|1|700mA|
+|3|SG-90 Servo motor|1|5V|700mA|
 
 ## For 12V
 Current drawn(C1)=900mA
