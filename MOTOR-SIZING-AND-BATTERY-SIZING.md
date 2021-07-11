@@ -43,7 +43,7 @@ Considering factor of safety(FOS)=1.3 Find torque =TFOS =0.0022051.3 =0.002866
 We need servo motor of specification Tower Pro SG-90 voltage 5V
 
 # Battery Sizing
-|:---:|:--------:|:------:|:-----:|:-----------:| 
+|:-:|:-:|:-:|:-:|:-:| 
 |Sl.NO|Components|Quantity|Voltage|Current drawn| 
 |1|DC motor|3|12V|900mA|
 |2|Arduino UNO R3|1|5V|100mA|
